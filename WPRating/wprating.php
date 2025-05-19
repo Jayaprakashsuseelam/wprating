@@ -1,11 +1,11 @@
 <?php
 /*
-Plugin Name: Sedar+ Rating
-Plugin URI: http://sedarplus.ca/
-Description: Manage Sedar+ Rating
+Plugin Name: WordPress Rating System
+Plugin URI: https://objectcure.com/
+Description: Manage Rating for WordPres posts
 Version: 1.0
-Author: Jp <jayaprakash.vasu@cgi.com>
-Author URI: https://cgi.com/
+Author: Jp <ideas.to.jp@gmail.com
+Author URI: https://objectcure.com/
 */
 
 /**
